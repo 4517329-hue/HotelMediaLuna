@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservación confirmada | Hotel Media Luna</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+
+            min-height: 100vh;
+
+            background:
+                linear-gradient(
+                    rgba(3, 55, 92, .78),
+                    rgba(3, 55, 92, .78)
+                ),
+                url("https://i.pinimg.com/1200x/3e/e9/37/3ee93783cda94caedfb766a77a7f74e0.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+
+        /* HEADER */
+
+        header {
+            background: #04375c;
+            padding: 18px 0;
+
+            border-bottom: 3px solid #d4af37;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            text-decoration: none;
+
+            font-size: 29px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #f1c84b;
+        }
+
+        .back {
+            color: white;
+            text-decoration: none;
+
+            font-weight: bold;
+        }
+
+        .back:hover {
+            color: #f1c84b;
+        }
+
+
+        /* CONFIRMACIÓN */
+
+        main {
+            flex: 1;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 50px 20px;
+        }
+
+        .confirmation {
+
+            width: 100%;
+            max-width: 650px;
+
+            background: white;
+
+            padding: 50px 40px;
+
+            border-radius: 20px;
+
+            text-align: center;
+
+            box-shadow:
+                0 20px 50px rgba(0,0,0,.3);
+
+            border-top: 6px solid #d4af37;
+
+            animation: aparecer .7s ease;
+        }
+
+
+        .check {
+
+            width: 85px;
+            height: 85px;
+
+            margin: 0 auto 25px;
+
+            border-radius: 50%;
+
+            background: #e8f7ee;
+
+            color: #20a35a;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 45px;
+        }
+
+
+        h1 {
+
+            color: #04375c;
+
+            font-size: 34px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .confirmation p {
+
+            color: #666;
+
+            font-size: 17px;
+
+            line-height: 1.7;
+
+            margin-bottom: 12px;
+        }
+
+
+        .reservation-number {
+
+            background: #f3f7fb;
+
+            border: 1px solid #dce4ea;
+
+            padding: 18px;
+
+            border-radius: 10px;
+
+            margin: 25px 0;
+
+            color: #04375c;
+
+            font-weight: bold;
+        }
+
+
+        .buttons {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            margin-top: 25px;
+        }
+
+
+        .btn {
+
+            display: inline-block;
+
+            padding: 13px 24px;
+
+            border-radius: 9px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            transition: .3s;
+        }
+
+
+        .btn-primary {
+
+            background: #04375c;
+
+            color: white;
+        }
+
+
+        .btn-primary:hover {
+
+            background: #12649a;
+
+            transform: translateY(-2px);
+        }
+
+
+        .btn-secondary {
+
+            background: #d4af37;
+
+            color: #04375c;
+        }
+
+
+        .btn-secondary:hover {
+
+            background: #f1c84b;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* FOOTER */
+
+        footer {
+
+            background: #04375c;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 22px;
+
+            border-top: 3px solid #d4af37;
+        }
+
+        footer p {
+
+            opacity: .9;
+
+            font-size: 14px;
+        }
+
+
+        @keyframes aparecer {
+
+            from {
+
+                opacity: 0;
+
+                transform: translateY(30px);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform: translateY(0);
+
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            header .container {
+
+                flex-direction: column;
+
+                gap: 12px;
+
+            }
+
+            .confirmation {
+
+                padding: 40px 25px;
+
+            }
+
+            h1 {
+
+                font-size: 28px;
+
+            }
+
+            .buttons {
+
+                flex-direction: column;
+
+            }
+
+            .btn {
+
+                width: 100%;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <header>
+
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                Hotel <span>Media luna</span>
+            </a>
+
+            <a href="reservas.html" class="back">
+            
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <div class="confirmation">
+
+            <div class="check">
+                ✓
+            </div>
+
+
+            <h1>
+                ¡Tu reservación está lista!
+            </h1>
+
+
+            <p>
+                Tu reservación en
+                <strong>Hotel Media Luna</strong>
+                se ha realizado correctamente.
+            </p>
+
+
+            <p>
+                Gracias por elegirnos.
+                Estamos preparados para recibirte.
+            </p>
+
+
+            <div class="reservation-number">
+
+                Número de reservación:
+                <br><br>
+
+                <strong>
+                    ML-2026-00125
+                </strong>
+
+            </div>
+
+
+            <p>
+                Hemos registrado los datos de tu reservación.
+            </p>
+
+
+            <div class="buttons">
+
+                <a
+                    href="index.html"
+                    class="btn btn-primary">
+
+                    Volver al inicio
+
+                </a>
+
+
+                <a
+                    href="habitaciones.html"
+                    class="btn btn-secondary">
+
+                    Ver habitaciones
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 Hotel Media luna |
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
+
